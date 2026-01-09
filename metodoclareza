@@ -1,0 +1,75 @@
+landing-page-base/
+├── index.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── img/
+├── README.md
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Vendas</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Sua oferta principal aqui</h1>
+    <p>Subtítulo com proposta de valor clara</p>
+    <a href="#checkout" class="btn">Quero acessar</a>
+  </section>
+
+  <section class="benefits">
+    <h2>O que você vai aprender</h2>
+    <ul>
+      <li>Benefício 1</li>
+      <li>Benefício 2</li>
+      <li>Benefício 3</li>
+    </ul>
+  </section>
+
+  <section id="checkout" class="cta">
+    <h2>Garanta sua vaga agora</h2>
+    <a href="#" class="btn btn-primary">Comprar agora</a>
+  </section>
+
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #111;
+}
+
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: #000;
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: #ffb703;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.benefits, .cta {
+  padding: 60px 20px;
+  text-align: center;
+}
